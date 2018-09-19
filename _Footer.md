@@ -1,1 +1,1 @@
-![](vSnMh1T.png)
+![](https://raw.githubusercontent.com/DarkMinded/EDBGSNew/master/vSnMh1T.png)
